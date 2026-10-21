@@ -1,0 +1,4 @@
+spring:
+  application:
+    name: immo-api
+spring.jpa.hibernate.ddl-auto: validate
