@@ -73,4 +73,52 @@ public class Mutation {
     public Integer getSurfaceTerrain() {
         return surfaceTerrain;
     }
+
+    public void setId(long id) {
+        this.id = id;
+    }
+
+    public void setDateMutation(LocalDate dateMutation) {
+        this.dateMutation = dateMutation;
+    }
+
+    public void setNatureMutation(String natureMutation) {
+        this.natureMutation = natureMutation;
+    }
+
+    public void setValeurFonciere(BigDecimal valeurFonciere) {
+        this.valeurFonciere = valeurFonciere;
+    }
+
+    public void setCodePostal(String codePostal) {
+        this.codePostal = codePostal;
+    }
+
+    public void setCodeCommune(String codeCommune) {
+        this.codeCommune = codeCommune;
+    }
+
+    public void setNomCommune(String nomCommune) {
+        this.nomCommune = nomCommune;
+    }
+
+    public void setCodeDepartement(String codeDepartement) {
+        this.codeDepartement = codeDepartement;
+    }
+
+    public void setTypeLocal(String typeLocal) {
+        this.typeLocal = typeLocal;
+    }
+
+    public void setSurfaceReelleBati(Integer surfaceReelleBati) {
+        this.surfaceReelleBati = surfaceReelleBati;
+    }
+
+    public void setNombrePieces(Integer nombrePieces) {
+        this.nombrePieces = nombrePieces;
+    }
+
+    public void setSurfaceTerrain(Integer surfaceTerrain) {
+        this.surfaceTerrain = surfaceTerrain;
+    }
 }
