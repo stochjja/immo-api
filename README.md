@@ -1,0 +1,1 @@
+![CI](https://github.com/stochjja/immo-api/actions/workflows/ci.yml/badge.svg)
