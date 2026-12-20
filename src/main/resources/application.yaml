@@ -2,3 +2,7 @@ spring:
   application:
     name: immo-api
 spring.jpa.hibernate.ddl-auto: validate
+logging:
+  level:
+    root: INFO
+    io.github.nicolasromeo.immo-api: INFO
