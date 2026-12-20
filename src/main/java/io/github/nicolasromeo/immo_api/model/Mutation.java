@@ -11,17 +11,25 @@ public class Mutation {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
+    private String idMutation;
     private LocalDate dateMutation;
-    private String natureMutation;
+    private String idParcelle;
     private BigDecimal valeurFonciere;
+    private String natureMutation;
+    private Integer adresseNumero;
+    private String adresseSuffixe;
+    private String adresseNomVoie;
     private String codePostal;
     private String codeCommune;
     private String nomCommune;
     private String codeDepartement;
+    private Double latitude;
+    private Double longitude;
     private String typeLocal;
     private Integer surfaceReelleBati;
-    private Integer nombrePieces;
+    private Integer nombrePiecesPrincipales;
     private Integer surfaceTerrain;
+    private String natureCulture;
 
     public Mutation() {
     }
@@ -66,8 +74,8 @@ public class Mutation {
         return surfaceReelleBati;
     }
 
-    public Integer getNombrePieces() {
-        return nombrePieces;
+    public Integer getNombrePiecesPrincipales() {
+        return nombrePiecesPrincipales;
     }
 
     public Integer getSurfaceTerrain() {
@@ -114,11 +122,75 @@ public class Mutation {
         this.surfaceReelleBati = surfaceReelleBati;
     }
 
-    public void setNombrePieces(Integer nombrePieces) {
-        this.nombrePieces = nombrePieces;
-    }
-
     public void setSurfaceTerrain(Integer surfaceTerrain) {
         this.surfaceTerrain = surfaceTerrain;
+    }
+
+    public String getIdMutation() {
+        return idMutation;
+    }
+
+    public void setIdMutation(String idMutation) {
+        this.idMutation = idMutation;
+    }
+
+    public String getIdParcelle() {
+        return idParcelle;
+    }
+
+    public void setIdParcelle(String idParcelle) {
+        this.idParcelle = idParcelle;
+    }
+
+    public Integer getAdresseNumero() {
+        return adresseNumero;
+    }
+
+    public void setAdresseNumero(Integer adresseNumero) {
+        this.adresseNumero = adresseNumero;
+    }
+
+    public String getAdresseNomVoie() {
+        return adresseNomVoie;
+    }
+
+    public void setAdresseNomVoie(String adresseNomVoie) {
+        this.adresseNomVoie = adresseNomVoie;
+    }
+
+    public Double getLatitude() {
+        return latitude;
+    }
+
+    public void setLatitude(Double latitude) {
+        this.latitude = latitude;
+    }
+
+    public Double getLongitude() {
+        return longitude;
+    }
+
+    public void setLongitude(Double longitude) {
+        this.longitude = longitude;
+    }
+
+    public void setNombrePiecesPrincipales(Integer nombrePiecesPrincipales) {
+        this.nombrePiecesPrincipales = nombrePiecesPrincipales;
+    }
+
+    public String getNatureCulture() {
+        return natureCulture;
+    }
+
+    public void setNatureCulture(String natureCulture) {
+        this.natureCulture = natureCulture;
+    }
+
+    public String getAdresseSuffixe() {
+        return adresseSuffixe;
+    }
+
+    public void setAdresseSuffixe(String adresseSuffixe) {
+        this.adresseSuffixe = adresseSuffixe;
     }
 }
